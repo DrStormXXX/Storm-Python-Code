@@ -1,4 +1,4 @@
-class Solution:
+class IterativeSolution:
     def factorial(self, n: int) -> int:
         # code here
         fact = 1     # All integer(fact) intialize (= 1)
@@ -10,4 +10,7 @@ class Solution:
             i += 1          # Update iteration 
         return fact
 
+
+class RecursiveSolution:
+    def Re
 
